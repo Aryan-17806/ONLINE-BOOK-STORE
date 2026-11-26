@@ -1,6 +1,6 @@
 const jwt = require('jsonwebtoken');
 
-const authanticateToken = (req, res, next) => {
+const authenticateToken = (req, res, next) => {
     const authHeader = req.headers['authorization'];
     const token = authHeader && authHeader.split(' ')[1];
 
@@ -17,4 +17,7 @@ const authanticateToken = (req, res, next) => {
     });
 };
 
-module.exports = { authanticateToken };
+module.exports = {
+    authenticateToken,
+    authanticateToken: authenticateToken
+};

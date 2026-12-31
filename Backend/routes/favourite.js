@@ -23,6 +23,8 @@ router.put("/addToFavourite", authanticateToken, async (req, res) => {
                 message: "Book is already in favourites"
             });
         }
+        
+        console.log("Adding book to favourites:", bookid, "for user:", id);
 
         await User.findByIdAndUpdate(id, {
             $push: { favourites: bookid }

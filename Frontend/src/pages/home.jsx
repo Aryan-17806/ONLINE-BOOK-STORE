@@ -1,8 +1,9 @@
+import Hero from "../components/Home/hero";
+
 const Home = () => {
     return (
-    <div className="h-screen bg-black text-white">
-        <h1>Home</h1>
-        
+    <div className="h-screen bg-zinc-900 text-white">
+        <Hero/>
     </div>
     );
 };

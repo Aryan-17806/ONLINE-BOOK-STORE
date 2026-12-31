@@ -11,7 +11,7 @@ const Navbar = () => {
     ];
 
     return (
-        <div className="bg-black text-white py-4 px-8 flex justify-between items-center">
+        <div className="bg-zinc-800 text-white py-4 px-8 flex justify-between items-center">
 
             <div className="flex items-center">
                 <img
